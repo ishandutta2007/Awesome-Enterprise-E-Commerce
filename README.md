@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Commerce (Oracle CX)](https://oracle.com)**  
-
-  Enterprise B2C and B2B e-commerce platform offering multi-site catalog management, AI-driven personalization, account-based B2B ordering, and tight integration with Oracle ERP and NetSuite.
-
-
-
-- **[Shopify Plus](https://shopify.com)**  
-
-  High-velocity cloud commerce platform renowned for high-converting checkout extensibility, global multi-currency expansion stores, B2B wholesale portals, and automated Flow workflows.
-
-
-
-- **[Salesforce Commerce Cloud](https://salesforce.com)**  
-
-  Enterprise omnichannel B2C and B2B commerce suite powered by Einstein/Agentforce AI, Order Management, and native synchronization with Salesforce CRM and Data Cloud.
-
-
-
-- **[Adobe Commerce (Enterprise Magento)](https://adobe.com)**  
-
-  Feature-rich enterprise commerce platform offering B2B company accounts, shared catalogs, visual Page Builder, Live Search, and deep integration with Adobe Experience Cloud.
-
-
-
-- **[BigCommerce Enterprise](https://bigcommerce.com)**  
-
-  Open SaaS e-commerce platform combining multi-storefront architecture, headless APIs, B2B Edition quoting/invoicing, and zero transaction fees across global payment gateways.
-
-
-
-- **[SAP Commerce Cloud](https://sap.com)**  
-
-  Enterprise-grade omnichannel B2B and B2C commerce platform engineered for complex product configuration, composable storefronts, and real-time integration with SAP S/4HANA.
-
-
-
-- **[commercetools](https://commercetools.com)**  
-
-  Pioneering cloud-native, MACH-certified (Microservices, API-first, Cloud-native, Headless) composable commerce platform built for custom enterprise retail architectures.
-
-
-
-- **[VTEX](https://vtex.com)**  
-
-  Enterprise digital commerce platform uniting native marketplace capabilities, distributed Order Management System (OMS), live shopping, and composable storefront tooling.
-
-
-
-- **[Spryker](https://spryker.com)**  
-
-  Modular, API-based composable commerce platform tailored for sophisticated B2B, enterprise marketplaces, and Unified Commerce business models.
-
-
-
-- **[Elastic Path](https://elasticpath.com)**  
-
-  Composable commerce SaaS offering Product Experience Manager (PXM), API-first microservices, subscription billing, and pre-composed storefronts.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle Commerce (Oracle CX)](https://oracle.com)** | Enterprise B2C and B2B e-commerce platform offering multi-site catalog management, AI-driven personalization, account-based B2B ordering, and tight integration with Oracle ERP and NetSuite. | ~$1,000+/mo (scoped modules) to $180,000–$300,000+/yr (enterprise) | No direct storefront free trial; OCI Free Tier offers 30-day $300 credit + Always Free infra/DB primitives | ~$67.4B annual revenue (Oracle Corp.) |
+| **[SAP Commerce Cloud](https://sap.com)** | Enterprise-grade omnichannel B2B and B2C commerce platform engineered for complex product configuration, composable storefronts, and real-time integration with SAP S/4HANA. | ~$150,000–$500,000+/yr (GMV & order-volume based) | No self-service free trial; guided product tours & sales-assisted demo only | ~$41.6B annual revenue (SAP SE, FY25) |
+| **[Salesforce Commerce Cloud](https://salesforce.com)** | Enterprise omnichannel B2C and B2B commerce suite powered by Einstein/Agentforce AI, Order Management, and native synchronization with Salesforce CRM and Data Cloud. | ~1%–3% of GMV (Starter Suite CRM w/ basic commerce from $25/user/mo) | No direct Commerce Cloud free trial; 14–30 day free trial on core CRM / Starter Suite | $41.5B annual revenue (Salesforce, FY26) |
+| **[Adobe Commerce (Enterprise Magento)](https://adobe.com)** | Feature-rich enterprise commerce platform offering B2B company accounts, shared catalogs, visual Page Builder, Live Search, and deep integration with Adobe Experience Cloud. | ~$22,000–$40,000/yr (entry GMV tier) up to $125,000–$190,000+/yr | No free trial for Adobe Commerce; Magento Open Source is free forever (self-hosted, unlimited) | $26.6B annual revenue (Adobe Inc., FY26) |
+| **[Shopify Plus](https://shopify.com)** | High-velocity cloud commerce platform renowned for high-converting checkout extensibility, global multi-currency expansion stores, B2B wholesale portals, and automated Flow workflows. | $2,300/mo (3-yr term) or $2,500/mo (1-yr term); 0.35%–0.40% GMV at scale | 3-day free trial (standard Shopify) + $1/mo promo; Plus requires custom sales contract | $11.6B annual revenue (Shopify, FY25) |
+| **[BigCommerce Enterprise](https://bigcommerce.com)** | Open SaaS e-commerce platform combining multi-storefront architecture, headless APIs, B2B Edition quoting/invoicing, and zero transaction fees across global payment gateways. | ~$29/mo (Standard) / ~$299/mo (Pro); Enterprise custom-quoted (~$1,000+/mo est.) | 15-day free trial (up to 30 days via partners) with full storefront & API access | $342.3M annual revenue (Commerce.com, FY25) |
+| **[VTEX](https://vtex.com)** | Enterprise digital commerce platform uniting native marketplace capabilities, distributed Order Management System (OMS), live shopping, and composable storefront tooling. | ~$250/mo (entry) to $2,000–$10,000+/mo + GMV performance fee | No free trial or free tier; sales-assisted demo & custom quote only | $240.5M annual revenue (VTEX, FY25) |
+| **[commercetools](https://commercetools.com)** | Pioneering cloud-native, MACH-certified (Microservices, API-first, Cloud-native, Headless) composable commerce platform built for custom enterprise retail architectures. | ~$150,000+/yr median ACV (order-volume based) | 60-day free trial (no credit card, full API access & sample data) | ~$175M–$194M ARR ($1.9B valuation) |
+| **[Elastic Path](https://elasticpath.com)** | Composable commerce SaaS offering Product Experience Manager (PXM), API-first microservices, subscription billing, and pre-composed storefronts. | $49,500/yr (entry tier, up to $5M GMV or 15,000 orders/yr) | Free trial available via website & AWS Marketplace (limited without dev setup) | ~$75M est. ARR ($113M–$149M funding) |
+| **[Spryker](https://spryker.com)** | Modular, API-based composable commerce platform tailored for sophisticated B2B, enterprise marketplaces, and Unified Commerce business models. | ~$100,000+/yr (custom modular & order-volume licensing) | No public self-service free trial; sales-assisted demo & AWS Marketplace contract terms | ~$26M–$50M+ est. ARR ($500M+ valuation) |
 
 
 
