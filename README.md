@@ -68,78 +68,78 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[Meilisearch (`meilisearch/meilisearch`)](https://github.com/meilisearch/meilisearch)** <a href="https://github.com/meilisearch/meilisearch/stargazers"><img src="https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white" alt="GitHub stars"></a>  
+- **[Meilisearch (`meilisearch/meilisearch`)](https://github.com/meilisearch/meilisearch)** <a href="https://github.com/meilisearch/meilisearch/stargazers"><img src="https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white" alt="GitHub_Stars"></a>  
   Lightning-fast open-source search engine powering sub-50ms typo-tolerant product discovery, dynamic faceted filtering, merchandising synonyms, and hybrid vector search.
 
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub stars"></a>  
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub_Stars"></a>  
   All-in-one open-source business suite natively uniting online storefront, multi-warehouse inventory, barcode picking/packing, accounting, and CRM in a single platform.
 
-- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** <a href="https://github.com/juspay/hyperswitch/stargazers"><img src="https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white" alt="GitHub stars"></a>  
+- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** <a href="https://github.com/juspay/hyperswitch/stargazers"><img src="https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white" alt="GitHub_Stars"></a>  
   Fast, modular open-source payment switch written in Rust providing unified checkout APIs, smart multi-processor routing, automatic retries, and PCI-compliant vaulting.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="GitHub stars"></a>  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="GitHub_Stars"></a>  
   Comprehensive open-source ERP and omnichannel commerce suite integrating product catalogs, dynamic pricing rules, point-of-sale (POS), order fulfillment, and double-entry accounting.
 
-- **[Medusa (`medusajs/medusa`)](https://github.com/medusajs/medusa)** <a href="https://github.com/medusajs/medusa/stargazers"><img src="https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white" alt="GitHub stars"></a>  
+- **[Medusa (`medusajs/medusa`)](https://github.com/medusajs/medusa)** <a href="https://github.com/medusajs/medusa/stargazers"><img src="https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white" alt="GitHub_Stars"></a>  
   Flagship open-source composable commerce engine built with TypeScript and Node.js—serving as a premier developer-first alternative to Shopify Plus and commercetools with modular workflows and plugins.
 
-- **[Bagisto (`bagisto/bagisto`)](https://github.com/bagisto/bagisto)** <a href="https://github.com/bagisto/bagisto/stargazers"><img src="https://img.shields.io/github/stars/bagisto/bagisto?style=social&color=white" alt="GitHub stars"></a>  
+- **[Bagisto (`bagisto/bagisto`)](https://github.com/bagisto/bagisto)** <a href="https://github.com/bagisto/bagisto/stargazers"><img src="https://img.shields.io/github/stars/bagisto/bagisto?style=social&color=white" alt="GitHub_Stars"></a>  
   Popular open-source e-commerce ecosystem built on Laravel and Vue.js offering multi-currency/multi-locale storefronts, multi-warehouse inventory, B2B/marketplace extensions, and REST/GraphQL APIs.
 
-- **[Typesense (`typesense/typesense`)](https://github.com/typesense/typesense)** <a href="https://github.com/typesense/typesense/stargazers"><img src="https://img.shields.io/github/stars/typesense/typesense?style=social&color=white" alt="GitHub stars"></a>  
+- **[Typesense (`typesense/typesense`)](https://github.com/typesense/typesense)** <a href="https://github.com/typesense/typesense/stargazers"><img src="https://img.shields.io/github/stars/typesense/typesense?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source, typo-tolerant search engine optimized for instant faceted e-commerce product search, geo-search, and semantic/vector merchandising.
 
-- **[Saleor (`saleor/saleor`)](https://github.com/saleor/saleor)** <a href="https://github.com/saleor/saleor/stargazers"><img src="https://img.shields.io/github/stars/saleor/saleor?style=social&color=white" alt="GitHub stars"></a>  
+- **[Saleor (`saleor/saleor`)](https://github.com/saleor/saleor)** <a href="https://github.com/saleor/saleor/stargazers"><img src="https://img.shields.io/github/stars/saleor/saleor?style=social&color=white" alt="GitHub_Stars"></a>  
   High-performance, GraphQL-first open-source headless e-commerce platform written in Python and Django offering multi-channel pricing, multi-warehouse inventory, and out-of-process Saleor Apps.
 
-- **[Spree Commerce (`spree/spree`)](https://github.com/spree/spree)** <a href="https://github.com/spree/spree/stargazers"><img src="https://img.shields.io/github/stars/spree/spree?style=social&color=white" alt="GitHub stars"></a>  
+- **[Spree Commerce (`spree/spree`)](https://github.com/spree/spree)** <a href="https://github.com/spree/spree/stargazers"><img src="https://img.shields.io/github/stars/spree/spree?style=social&color=white" alt="GitHub_Stars"></a>  
   Mature, modular open-source Ruby on Rails headless e-commerce platform supporting multi-vendor marketplaces, multi-currency/multi-language stores, and customizable checkout flows.
 
-- **[Magento Open Source (`magento/magento2`)](https://github.com/magento/magento2)** <a href="https://github.com/magento/magento2/stargazers"><img src="https://img.shields.io/github/stars/magento/magento2?style=social&color=white" alt="GitHub stars"></a>  
+- **[Magento Open Source (`magento/magento2`)](https://github.com/magento/magento2)** <a href="https://github.com/magento/magento2/stargazers"><img src="https://img.shields.io/github/stars/magento/magento2?style=social&color=white" alt="GitHub_Stars"></a>  
   Industry-standard, feature-packed open-source PHP e-commerce platform powering global online stores with multi-store management, complex catalog rules, and an unmatched extension ecosystem.
 
-- **[WooCommerce (`woocommerce/woocommerce`)](https://github.com/woocommerce/woocommerce)** <a href="https://github.com/woocommerce/woocommerce/stargazers"><img src="https://img.shields.io/github/stars/woocommerce/woocommerce?style=social&color=white" alt="GitHub stars"></a>  
+- **[WooCommerce (`woocommerce/woocommerce`)](https://github.com/woocommerce/woocommerce)** <a href="https://github.com/woocommerce/woocommerce/stargazers"><img src="https://img.shields.io/github/stars/woocommerce/woocommerce?style=social&color=white" alt="GitHub_Stars"></a>  
   World's most ubiquitous open-source e-commerce plugin for WordPress supporting extensive payment gateways, subscriptions, REST APIs, and full data ownership.
 
-- **[nopCommerce (`nopSolutions/nopCommerce`)](https://github.com/nopSolutions/nopCommerce)** <a href="https://github.com/nopSolutions/nopCommerce/stargazers"><img src="https://img.shields.io/github/stars/nopSolutions/nopCommerce?style=social&color=white" alt="GitHub stars"></a>  
+- **[nopCommerce (`nopSolutions/nopCommerce`)](https://github.com/nopSolutions/nopCommerce)** <a href="https://github.com/nopSolutions/nopCommerce/stargazers"><img src="https://img.shields.io/github/stars/nopSolutions/nopCommerce?style=social&color=white" alt="GitHub_Stars"></a>  
   Enterprise-grade open-source ASP.NET Core e-commerce platform with multi-store, multi-vendor, B2B/B2C workflows, and GDPR compliance out of the box.
 
-- **[PrestaShop (`PrestaShop/PrestaShop`)](https://github.com/PrestaShop/PrestaShop)** <a href="https://github.com/PrestaShop/PrestaShop/stargazers"><img src="https://img.shields.io/github/stars/PrestaShop/PrestaShop?style=social&color=white" alt="GitHub stars"></a>  
+- **[PrestaShop (`PrestaShop/PrestaShop`)](https://github.com/PrestaShop/PrestaShop)** <a href="https://github.com/PrestaShop/PrestaShop/stargazers"><img src="https://img.shields.io/github/stars/PrestaShop/PrestaShop?style=social&color=white" alt="GitHub_Stars"></a>  
   Widely deployed open-source PHP/Symfony e-commerce solution providing rich catalog management, international tax/shipping localization, and thousands of community modules.
 
-- **[Vendure (`vendure-ecommerce/vendure`)](https://github.com/vendure-ecommerce/vendure)** <a href="https://github.com/vendure-ecommerce/vendure/stargazers"><img src="https://img.shields.io/github/stars/vendure-ecommerce/vendure?style=social&color=white" alt="GitHub stars"></a>  
+- **[Vendure (`vendure-ecommerce/vendure`)](https://github.com/vendure-ecommerce/vendure)** <a href="https://github.com/vendure-ecommerce/vendure/stargazers"><img src="https://img.shields.io/github/stars/vendure-ecommerce/vendure?style=social&color=white" alt="GitHub_Stars"></a>  
   Modern, headless open-source GraphQL e-commerce framework built with TypeScript, NestJS, and TypeORM designed for high customization, B2B/B2C channels, and clean plugin extensibility.
 
-- **[Sylius (`Sylius/Sylius`)](https://github.com/Sylius/Sylius)** <a href="https://github.com/Sylius/Sylius/stargazers"><img src="https://img.shields.io/github/stars/Sylius/Sylius?style=social&color=white" alt="GitHub stars"></a>  
+- **[Sylius (`Sylius/Sylius`)](https://github.com/Sylius/Sylius)** <a href="https://github.com/Sylius/Sylius/stargazers"><img src="https://img.shields.io/github/stars/Sylius/Sylius?style=social&color=white" alt="GitHub_Stars"></a>  
   Modern, BDD-tested open-source headless e-commerce framework built on Symfony PHP praised for clean architecture, custom checkout state machines, and enterprise B2B adaptability.
 
-- **[Solidus (`solidusio/solidus`)](https://github.com/solidusio/solidus)** <a href="https://github.com/solidusio/solidus/stargazers"><img src="https://img.shields.io/github/stars/solidusio/solidus?style=social&color=white" alt="GitHub stars"></a>  
+- **[Solidus (`solidusio/solidus`)](https://github.com/solidusio/solidus)** <a href="https://github.com/solidusio/solidus/stargazers"><img src="https://img.shields.io/github/stars/solidusio/solidus?style=social&color=white" alt="GitHub_Stars"></a>  
   Battle-tested, security-focused open-source Ruby on Rails e-commerce platform engineered for high-volume brands requiring deeply customized inventory, promotion, and order logic.
 
-- **[Shopizer (`shopizer-ecommerce/shopizer`)](https://github.com/shopizer-ecommerce/shopizer)** <a href="https://github.com/shopizer-ecommerce/shopizer/stargazers"><img src="https://img.shields.io/github/stars/shopizer-ecommerce/shopizer?style=social&color=white" alt="GitHub stars"></a>  
+- **[Shopizer (`shopizer-ecommerce/shopizer`)](https://github.com/shopizer-ecommerce/shopizer)** <a href="https://github.com/shopizer-ecommerce/shopizer/stargazers"><img src="https://img.shields.io/github/stars/shopizer-ecommerce/shopizer?style=social&color=white" alt="GitHub_Stars"></a>  
   Java & Spring Boot open-source headless e-commerce software offering REST APIs, multi-store management, and microservices-ready architecture.
 
-- **[Pimcore (`pimcore/pimcore`)](https://github.com/pimcore/pimcore)** <a href="https://github.com/pimcore/pimcore/stargazers"><img src="https://img.shields.io/github/stars/pimcore/pimcore?style=social&color=white" alt="GitHub stars"></a>  
+- **[Pimcore (`pimcore/pimcore`)](https://github.com/pimcore/pimcore)** <a href="https://github.com/pimcore/pimcore/stargazers"><img src="https://img.shields.io/github/stars/pimcore/pimcore?style=social&color=white" alt="GitHub_Stars"></a>  
   Enterprise-grade open-source Product Information Management (PIM), Master Data Management (MDM), Digital Asset Management (DAM), and Digital Experience Platform (DXP).
 
-- **[Shopware 6 (`shopware/shopware`)](https://github.com/shopware/shopware)** <a href="https://github.com/shopware/shopware/stargazers"><img src="https://img.shields.io/github/stars/shopware/shopware?style=social&color=white" alt="GitHub stars"></a>  
+- **[Shopware 6 (`shopware/shopware`)](https://github.com/shopware/shopware)** <a href="https://github.com/shopware/shopware/stargazers"><img src="https://img.shields.io/github/stars/shopware/shopware?style=social&color=white" alt="GitHub_Stars"></a>  
   Leading European open-source API-first e-commerce platform built on Symfony and Vue.js featuring a visual Rule Builder, Flow Builder automation, and headless storefront APIs.
 
-- **[Alokai / Storefront UI (`vuestorefront/storefront-ui`)](https://github.com/vuestorefront/storefront-ui)** <a href="https://github.com/vuestorefront/storefront-ui/stargazers"><img src="https://img.shields.io/github/stars/vuestorefront/storefront-ui?style=social&color=white" alt="GitHub stars"></a>  
+- **[Alokai / Storefront UI (`vuestorefront/storefront-ui`)](https://github.com/vuestorefront/storefront-ui)** <a href="https://github.com/vuestorefront/storefront-ui/stargazers"><img src="https://img.shields.io/github/stars/vuestorefront/storefront-ui?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source headless commerce frontend design system and UI component library engineered for fast, accessible, mobile-first storefronts.
 
-- **[Broadleaf Commerce (`broadleafcommerce/broadleafcommerce`)](https://github.com/broadleafcommerce/broadleafcommerce)** <a href="https://github.com/broadleafcommerce/broadleafcommerce/stargazers"><img src="https://img.shields.io/github/stars/broadleafcommerce/broadleafcommerce?style=social&color=white" alt="GitHub stars"></a>  
+- **[Broadleaf Commerce (`broadleafcommerce/broadleafcommerce`)](https://github.com/broadleafcommerce/broadleafcommerce)** <a href="https://github.com/broadleafcommerce/broadleafcommerce/stargazers"><img src="https://img.shields.io/github/stars/broadleafcommerce/broadleafcommerce?style=social&color=white" alt="GitHub_Stars"></a>  
   Enterprise Java/Spring-based open-source e-commerce framework built for complex B2B, B2C, and multi-tenant marketplace deployments.
 
-- **[Ever Gauzy / Ever Demand (`ever-co/ever-demand`)](https://github.com/ever-co/ever-demand)** <a href="https://github.com/ever-co/ever-demand/stargazers"><img src="https://img.shields.io/github/stars/ever-co/ever-demand?style=social&color=white" alt="GitHub stars"></a>  
+- **[Ever Gauzy / Ever Demand (`ever-co/ever-demand`)](https://github.com/ever-co/ever-demand)** <a href="https://github.com/ever-co/ever-demand/stargazers"><img src="https://img.shields.io/github/stars/ever-co/ever-demand?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source on-demand commerce and delivery platform built with TypeScript and Angular/NestJS for multi-store ordering, real-time tracking, and merchant management.
 
-- **[Apache OFBiz (`apache/ofbiz-framework`)](https://github.com/apache/ofbiz-framework)** <a href="https://github.com/apache/ofbiz-framework/stargazers"><img src="https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white" alt="GitHub stars"></a>  
+- **[Apache OFBiz (`apache/ofbiz-framework`)](https://github.com/apache/ofbiz-framework)** <a href="https://github.com/apache/ofbiz-framework/stargazers"><img src="https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white" alt="GitHub_Stars"></a>  
   Mature Apache Foundation open-source enterprise resource planning and e-commerce suite featuring built-in catalog, order management, warehouse, and accounting engines.
 
-- **[Akeneo PIM Community Edition (`akeneo/pim-community-dev`)](https://github.com/akeneo/pim-community-dev)** <a href="https://github.com/akeneo/pim-community-dev/stargazers"><img src="https://img.shields.io/github/stars/akeneo/pim-community-dev?style=social&color=white" alt="GitHub stars"></a>  
+- **[Akeneo PIM Community Edition (`akeneo/pim-community-dev`)](https://github.com/akeneo/pim-community-dev)** <a href="https://github.com/akeneo/pim-community-dev/stargazers"><img src="https://img.shields.io/github/stars/akeneo/pim-community-dev?style=social&color=white" alt="GitHub_Stars"></a>  
   Leading open-source Product Information Management (PIM) system centralizing millions of SKUs, localized product attributes, digital assets, and multi-channel catalog syndication.
 
 ---
@@ -147,7 +147,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 ## 🤝 How to Contribute
 
 1. Fork this repository.
-2. Add or update an entry in `README.md` with accurate pricing, free tier/trial limits, or GitHub star badges.
+2. Add or update an entry in `README.md` with accurate pricing, free tier/trial limits, or GitHub Stars_Badges.
 3. Open a Pull Request with a clear summary of your changes.
 
 ---
@@ -172,4 +172,4 @@ If you found this curated list helpful for your architecture or product research
 
 ## ⚠️ Disclaimer
 
-Pricing, free tier limits, revenue/valuation figures, and GitHub star counts are compiled from public vendor documentation, financial filings, and market benchmarks as of December 2026. Always verify current contract terms directly with the respective vendor.
+Pricing, free tier limits, revenue/valuation figures, and GitHub Stars_Counts are compiled from public vendor documentation, financial filings, and market benchmarks as of December 2026. Always verify current contract terms directly with the respective vendor.
